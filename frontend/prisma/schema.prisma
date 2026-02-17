@@ -12,7 +12,7 @@ model User {
   name          String
   email         String
   password      String 
-  username      String
-  createAt      DataTime          @default(now())
-  updateAt      DateTime          @updateAt
+  username      String?
+  createAt      DateTime          @default(now())
+  updateAt      DateTime          @updatedAt
 }
